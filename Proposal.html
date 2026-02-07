@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Annaya - From Saksham</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hey Annaya,</h1>
+        <p>I've been wanting to tell you this for a while. You're amazing, and I really like you. Will you be my girlfriend?</p>
+        <img src="https://via.placeholder.com/300x200?text=Your+Photo+Here" alt="A picture of us or something special" class="image">
+        <button id="revealBtn">Click to Reveal My Heart</button>
+        <div id="hiddenMessage" class="hidden">
+            <p>From the moment I met you, my world got brighter. Let's make memories together. Love, Saksham.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fecfef);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+}
+
+h1 {
+    color: #e91e63;
+}
+
+.image {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #c2185b;
+}
+
+.hidden {
+    display: none;
+    margin-top: 20px;
+    font-style: italic;
+}
+document.getElementById('revealBtn').addEventListener('click', function() {
+    const message = document.getElementById('hiddenMessage');
+    message.style.display = 'block';
+    this.style.display = 'none';
+});
